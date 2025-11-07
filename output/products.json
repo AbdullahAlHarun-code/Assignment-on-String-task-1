@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Dell Optiplex 7040 Business Desktop i7 i7-6700 DDR4 256GB SSD Windows SFF 16GB Ram",
+    "price": "€154.00",
+    "description": "Dell Optiplex 7040 SFF 7th Gen Intel® Core™ i7 Processor 8GB DDR4 Memory 256GB Solid State Drive Windows 10 COM, HDMI, VGA SKU: DP026",
+    "link": "https://www.laptopmarket.ie/product/dell-optiplex-7040-business-desktop-i7-i7-6700-ddr4-256gb-ssd-windows-sff-16gb-ram/"
+  },
+  {
+    "name": "HP ProDesk 600 G4 i5-8500 8GB 256GB SSD Windows 11",
+    "price": "€189.00",
+    "description": "HP ProDesk 600 G4 SFF Intel® Core™ i5-8500 8GB DDR4 Memory 256GB SSD Windows 11 Pro",
+    "link": "https://www.laptopmarket.ie/product/hp-prodesk-600-g4-i5-8500-8gb-256gb-ssd-windows-11/"
+  },
+  {
+    "name": "Lenovo ThinkCentre M900 Tiny i5-6500T 8GB 256GB SSD Windows 10",
+    "price": "€169.00",
+    "description": "Lenovo ThinkCentre M900 Tiny Intel® Core™ i5-6500T 8GB DDR4 Memory 256GB SSD Windows 10 Pro",
+    "link": "https://www.laptopmarket.ie/product/lenovo-thinkcentre-m900-tiny-i5-6500t-8gb-256gb-ssd-windows-10/"
+  },
+  {
+    "name": "Dell Latitude 5490 i5-8350U 16GB 512GB SSD Windows 11",
+    "price": "€329.00",
+    "description": "Dell Latitude 5490 Intel® Core™ i5-8350U 16GB DDR4 Memory 512GB SSD Windows 11 Pro",
+    "link": "https://www.laptopmarket.ie/product/dell-latitude-5490-i5-8350u-16gb-512gb-ssd-windows-11/"
+  },
+  {
+    "name": "HP EliteBook 840 G5 i7-8650U 16GB 512GB SSD Windows 11",
+    "price": "€459.00",
+    "description": "HP EliteBook 840 G5 Intel® Core™ i7-8650U 16GB DDR4 Memory 512GB SSD Windows 11 Pro",
+    "link": "https://www.laptopmarket.ie/product/hp-elitebook-840-g5-i7-8650u-16gb-512gb-ssd-windows-11/"
+  }
+]
